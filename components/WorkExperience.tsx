@@ -23,7 +23,7 @@ const EXPERIENCES = [
     duration: "Jan 2026 — Mar 2026",
     points: ["Made web designs.", "Implemented responsive layouts."],
     skills: ["JavaScript", "TypeScript", "React.js", "Next.js", "Git", "GitHub"],
-    icon: "https://media.licdn.com/dms/image/v2/D4D0BAQFAmo8xZDNvXg/company-logo_200_200/B4DZzl0IXYIoAI-/0/1773382174645/digitano_logo?e=1781136000&v=beta&t=N0Nhau9xSwBIcdcES76yuLSsRxQmgpxx9-beUEnFbuU" 
+    icon: "/digitano_logo.jpg" 
   },
   {
     company: "10Pearls",
@@ -32,7 +32,7 @@ const EXPERIENCES = [
     duration: "Sep 2025 — Nov 2025",
     points: ["Built a Notes App.", "Collaborated with senior mentors."],
     skills: ["React.js" , "Node.js" , "Express.js" , "PostgreSQL" , "Git" , "GitHub" , "SonarQube"],
-    icon: "https://media.licdn.com/dms/image/v2/C560BAQHnbvmW4GCNAg/company-logo_200_200/company-logo_200_200/0/1630596526366/10pearls_logo?e=1781136000&v=beta&t=vonjzLyeKq3XONHXUsC_zVfXjA3Lj3cDuP5AvX3H_Zo"
+    icon: "/10pearls_logo.jpg"
   }
 ];
 
